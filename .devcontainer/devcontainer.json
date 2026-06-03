@@ -1,0 +1,9 @@
+{
+  "name": "VNC Desktop Environment",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "customizations": {
+    "codespaces": {
+      "openPorts": [6080]
+    }
+  },
+}
